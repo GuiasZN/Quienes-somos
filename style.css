@@ -1,8 +1,15 @@
-body{
+body{ justify-content: center; align-items: center; text-align: center;
     background-color: #006FB3;
     color: aliceblue;
 }
 
-h1{
+h1, h2{
      font-family: "Fredoka", sans-serif;
+}
+h5{
+    font-family: "Asap", sans-serif;
+}
+
+img{
+    width: 80vw;
 }
